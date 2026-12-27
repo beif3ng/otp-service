@@ -1,0 +1,3 @@
+- name: Print test message
+  ansible.builtin.debug:
+    msg: test

@@ -10,3 +10,6 @@ __pycache__/
 outbox/
 *.zip
 *.jpg
+
+# Real host IPs
+ansible/inventory.yml

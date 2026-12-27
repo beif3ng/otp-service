@@ -1,0 +1,5 @@
+- name: Host hardening
+  hosts: otp-test
+  become: true
+  roles:
+    - hardening
